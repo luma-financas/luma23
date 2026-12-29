@@ -1,0 +1,22 @@
+# Controle Financeiro da Luma — PWA
+
+## Publicar gratuitamente no GitHub Pages
+
+1. Entre em https://github.com e faça login (ou crie uma conta).
+2. Crie um repositório novo. Sugestão de nome: `luma-financas`.
+3. Deixe o repositório **Private** se não quiser que outras pessoas encontrem o código. Atenção: o GitHub Pages em contas/repositórios privados pode depender do plano; para publicação gratuita garantida, use um repositório **Public**. O site publicado será acessível a quem tiver o endereço.
+4. Envie os quatro itens desta pasta para a raiz do repositório: `index.html`, `manifest.webmanifest`, `sw.js` e a pasta `icons`.
+5. No repositório, abra **Settings → Pages**.
+6. Em **Build and deployment**, escolha **Deploy from a branch**; selecione `main` e `/ (root)` e salve.
+7. Aguarde o GitHub informar o endereço publicado. Ele terá formato `https://SEU-USUARIO.github.io/luma-financas/`.
+
+## Instalar no celular
+
+- Android/Chrome: abra o endereço publicado, menu ⋮ → **Instalar app** ou **Adicionar à tela inicial**.
+- iPhone/Safari: abra o endereço no Safari, botão Compartilhar → **Adicionar à Tela de Início**.
+
+## Dados e privacidade
+
+- O app não usa banco de dados nem envia lançamentos para um servidor. Os dados permanecem no armazenamento local do navegador/dispositivo.
+- Faça backups regularmente na tela **Backup**. Antes de trocar de navegador, aparelho ou endereço publicado, exporte o backup.
+- O site publicado é acessível pela internet. Não coloque dados pessoais no código-fonte; os lançamentos ficam no armazenamento local do aparelho.
